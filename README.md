@@ -1,5 +1,7 @@
 ## Hi, I’m FishPurr 🐾
-💻 Developer · 🌱 Learner · ✨ Dreamer
+*Magical girl* >ω<  
+  
+💻 Beginner Developer · 🌱 Learner · ✨ Dreamer
 
 🛠️ Skills
 🍬 C#/kotlin
